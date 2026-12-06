@@ -1,8 +1,8 @@
 # Informe de la red neuronal multimercado
 
-Actualizado: 06/12/2026 01:01 · Versión 1.0 · Creada: 11/10/2026 08:46
+Actualizado: 06/12/2026 02:01 · Versión 1.0 · Creada: 11/10/2026 08:46
 
-**Cartera:** 629.35 € (empezó con 1000 €) · comprar y mantener repartido: 708.95 € · invertido 100 % · comisiones 24 €
+**Cartera:** 632.46 € (empezó con 1000 €) · comprar y mantener repartido: 710.66 € · invertido 100 % · comisiones 24 €
 
 **¿Acierta la dirección?** Todavía en ningún mercado (hace falta z ≥ 2; en el laboratorio no lo consiguió).
 
@@ -13,7 +13,7 @@ IC = correlación entre lo que prevé y lo que pasa (0 = azar). Sus predicciones
 | Bitcoin | 21 % | +4.3 % | +0.150 (z +0.5) · dirección 47 % · 57 predicciones |
 | Ethereum | 24 % | +8.5 % | +0.129 (z +0.4) · dirección 37 % · 57 predicciones |
 | BNB | 4 % | +6.8 % | +0.282 (z +1.0) · dirección 53 % · 57 predicciones |
-| XRP | 21 % | +7.5 % | -0.013 (z -0.0) · dirección 56 % · 57 predicciones |
+| XRP | 20 % | +7.5 % | -0.013 (z -0.0) · dirección 56 % · 57 predicciones |
 | Solana | 31 % | +9.3 % | +0.149 (z +0.5) · dirección 44 % · 57 predicciones |
 | Dólar | 0 % | +0.5 % | +0.127 (z +0.4) · dirección 60 % · 57 predicciones |
 | S&P 500 | 0 % | +1.2 % | +0.274 (z +0.9) · dirección 60 % · 57 predicciones |
