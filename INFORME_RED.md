@@ -1,8 +1,8 @@
 # Informe de la red neuronal multimercado
 
-Actualizado: 07/12/2026 02:01 · Versión 1.0 · Creada: 11/10/2026 08:46
+Actualizado: 07/12/2026 03:01 · Versión 1.0 · Creada: 11/10/2026 08:46
 
-**Cartera:** 670.27 € (empezó con 1000 €) · comprar y mantener repartido: 731.17 € · invertido 100 % · comisiones 24 €
+**Cartera:** 675.56 € (empezó con 1000 €) · comprar y mantener repartido: 733.91 € · invertido 100 % · comisiones 24 €
 
 **¿Acierta la dirección?** Todavía en ningún mercado (hace falta z ≥ 2; en el laboratorio no lo consiguió).
 
