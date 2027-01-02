@@ -1,6 +1,6 @@
 # Informe de aprendizaje del bot
 
-Actualizado: 02/01/2027 00:00 · Moneda: BTCEUR · Versión del modelo: 2.1 · Simulación iniciada: 10/10/2026 01:09
+Actualizado: 02/01/2027 01:01 · Moneda: BTCEUR · Versión del modelo: 2.1 · Simulación iniciada: 10/10/2026 01:09
 
 ## ✅ Veredicto: Aprende algo útil
 
@@ -19,15 +19,15 @@ Antes de conocer cada resultado se guardan dos predicciones de *"¿subirá lo su
 
 | Periodo | Predicciones | Aciertos cerebro | Aciertos adivino | Habilidad | z | Veredicto |
 |---|---:|---:|---:|---:|---:|---|
-| Últimos 30 días | 720 | 72.8 % | 57.4 % | +23.1 % | +1.74 | Indicios, sin confirmar |
-| Últimos 90 días | 2017 | 72.7 % | 62.0 % | +21.1 % | +2.44 | Aprende algo útil |
-| Desde el inicio (en directo) | 2017 | 72.7 % | 62.0 % | +21.1 % | +2.44 | Aprende algo útil |
+| Últimos 30 días | 720 | 72.8 % | 57.4 % | +23.2 % | +1.75 | Indicios, sin confirmar |
+| Últimos 90 días | 2018 | 72.7 % | 62.0 % | +21.1 % | +2.44 | Aprende algo útil |
+| Desde el inicio (en directo) | 2018 | 72.7 % | 62.0 % | +21.1 % | +2.44 | Aprende algo útil |
 | Preentrenamiento (historia previa) | 2379 | 72.6 % | 56.2 % | +24.1 % | +3.44 | Aprende algo útil |
 
 ## Resultado de la cartera ficticia
 
 - Bot: **934.10 €** (-6.6 %)
-- Comprar y mantener: **609.71 €** (-39.0 %)
+- Comprar y mantener: **606.79 €** (-39.3 %)
 - Operaciones: 4 · Comisiones pagadas: 4.00 €
 
 ## Evolución por semanas
@@ -47,7 +47,7 @@ Una semana sola es poco para juzgar: lo importante es la tendencia de varias sem
 | 07/12/2026 | 2.1 | 168 | +5.5 % | +0.18 | Pocos datos todavía | 934.10 € | 598.32 € |
 | 14/12/2026 | 2.1 | 168 | +33.2 % | +1.35 | Pocos datos todavía | 934.10 € | 581.06 € |
 | 21/12/2026 | 2.1 | 168 | +28.4 % | +1.53 | Pocos datos todavía | 934.10 € | 625.41 € |
-| 28/12/2026 | 2.1 | 96 | +9.5 % | +0.38 | Pocos datos todavía | 934.10 € | 634.96 € |
+| 28/12/2026 | 2.1 | 97 | +9.6 % | +0.38 | Pocos datos todavía | 934.10 € | 632.46 € |
 
 ## Lo que ha aprendido (pesos del cerebro)
 
@@ -55,21 +55,21 @@ Si un peso cambia mucho de signo de una semana a otra, el cerebro está persigui
 
 | Indicador | Peso al empezar el diario | Peso ahora |
 |---|---:|---:|
-| Cambio última vela | -0.120 | +0.032 |
-| Cambio últimas 4 velas | -0.100 | -0.322 |
-| Cambio últimas 24 velas | -0.261 | -0.072 |
-| Distancia a la media de 24 velas | +0.134 | +0.123 |
-| Distancia a la media de 96 velas | -1.542 | -1.677 |
-| RSI 14 (fuerza compradora) | +0.118 | -0.070 |
-| Volatilidad 24 velas | +0.306 | +0.705 |
-| Volumen relativo | +0.095 | -0.119 |
-| Tamaño de la última vela | +0.072 | -0.017 |
-| Fear & Greed (miedo/codicia) | -1.276 | -1.441 |
+| Cambio última vela | -0.120 | +0.046 |
+| Cambio últimas 4 velas | -0.100 | -0.325 |
+| Cambio últimas 24 velas | -0.261 | -0.068 |
+| Distancia a la media de 24 velas | +0.134 | +0.140 |
+| Distancia a la media de 96 velas | -1.542 | -1.680 |
+| RSI 14 (fuerza compradora) | +0.118 | -0.052 |
+| Volatilidad 24 velas | +0.306 | +0.696 |
+| Volumen relativo | +0.095 | -0.103 |
+| Tamaño de la última vela | +0.072 | -0.011 |
+| Fear & Greed (miedo/codicia) | -1.276 | -1.421 |
 | Cambio del Fear & Greed en 7 días | -0.411 | -0.026 |
 
 ## ¿Cuándo revisar y retocar?
 
-- **Próxima revisión recomendada: 08/01/2027**. Llevamos 2017 predicciones evaluadas en directo.
+- **Próxima revisión recomendada: 08/01/2027**. Llevamos 2018 predicciones evaluadas en directo.
 - No toques nada antes de 30 días: con menos datos cualquier conclusión es ruido.
 - Después, revisa **una vez al mes**. Cambia **una sola cosa** cada vez, sube `VERSION_MODELO` en `config.py` y apunta el cambio en `CAMBIOS.md`.
 - Si tras 2-3 meses ninguna versión llega a "Aprende algo útil", lo más probable es que no haya patrón aprovechable con estos indicadores: es un resultado válido, no un fallo.
